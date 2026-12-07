@@ -9,7 +9,7 @@ object Dependencies {
     val logback = "1.6.8"
     val circe = "0.14.17"
     val typesafeConfig = "1.4.10"
-    val pureconfig = "0.17.11"
+    val pureconfig = "0.17.12"
     val doobie = "1.0.0-RC14"
     val log4cats = "2.8.0"
     val mouse = "1.4.0"
