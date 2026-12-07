@@ -13,7 +13,7 @@ object Dependencies {
     val doobie = "1.0.0-RC14"
     val log4cats = "2.8.0"
     val mouse = "1.4.0"
-    val chimney = "2.1.1"
+    val chimney = "2.1.2"
     val fly4s = "2.0.0"
     val flyway = "13.13.0"
     val scalacheckShapeless = "1.3.2"
