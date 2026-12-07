@@ -20,7 +20,7 @@ object Dependencies {
     val testcontainersScala = "0.44.1"
     val testcontainersPostgresql = "2.0.5"
     val catsEffectTesting = "1.8.0"
-    val tapir = "1.14.1"
+    val tapir = "1.14.2"
     val caffeine = "3.3.1"
     val otel4sSdk = "0.19.5"
     val http4sOtel4s = "0.20.0"
