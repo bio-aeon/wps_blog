@@ -22,7 +22,7 @@ object Dependencies {
     val catsEffectTesting = "1.8.0"
     val tapir = "1.14.1"
     val caffeine = "3.3.1"
-    val otel4sSdk = "0.19.5"
+    val otel4sSdk = "0.19.6"
     val http4sOtel4s = "0.20.0"
     val logstashLogbackEncoder = "9.0"
     val distage = "1.2.25"
