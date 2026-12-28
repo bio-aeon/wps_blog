@@ -6,7 +6,7 @@ object Dependencies {
     val tofu = "0.14.3"
     val specs2 = "4.23.0"
     val http4s = "0.23.39"
-    val logback = "1.6.8"
+    val logback = "1.6.10"
     val circe = "0.14.17"
     val typesafeConfig = "1.4.10"
     val pureconfig = "0.17.11"
